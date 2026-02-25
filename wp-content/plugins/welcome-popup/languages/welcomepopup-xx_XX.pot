@@ -1,0 +1,329 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Welcome Popup\n"
+"POT-Creation-Date: 2013-09-07 10:23+0500\n"
+"PO-Revision-Date: 2013-09-07 10:23+0500\n"
+"Last-Translator: Ivan Churakov <ichurakov@gmail.com>\n"
+"Language-Team: Ivan Churakov\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.5.4\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/"
+"welcome-popup\n"
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:30
+msgid ""
+"Dear visitor! This is demonstration of <a href=\"http://www.icprojects.net/"
+"welcome-popup.html\">Welcome Popup</a> plugin."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:92
+msgid "Cookie lifetime must be at least 0 days"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:93
+msgid "Start delay must be valid value"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:94
+msgid "Autoclose delay must be valid value"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:95
+msgid "Width of popup box must be at least 150px"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:96
+msgid "Height of popup box must be at least 20px"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:97
+msgid "Popup box color must be valid value"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:99
+msgid "Popup box background URL must be valid URL"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:101
+msgid "Overlay color must be valid value"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:102
+msgid "Overlay opacity must be between 0 and 1"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:131
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:139
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:170
+msgid "Welcome Popup"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:132
+msgid "Disable Welcome Popup"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:132
+msgid ""
+"Please tick checkbox to disable welcome popup for this post. This option is "
+"available if you selected \"All website pages\" display mode on settings "
+"page."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:140
+msgid "Activate Welcome Popup"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:140
+msgid ""
+"Please tick checkbox if you would like to activate welcome popup for this "
+"post. This option is ignored if you selected \"All website pages\" display "
+"mode on settings page."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:186
+msgid "The following error(s) exists:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:187
+msgid "All counters successfully cleared."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:190
+msgid "Welcome Popup - Settings"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:197
+msgid "General Settings"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:201
+msgid "Reset cookie:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:203
+msgid "Reset Cookie"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:204
+msgid ""
+"Click button to reset cookie. After reset welcome popup will appears for all "
+"users. Do this operation if you changed content of popup box and want to "
+"display it to returning visitors."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:208
+msgid "Cookie lifetime (days):"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:211
+msgid ""
+"Please set cookie lifetime. Cookie expires after this amount of days and "
+"popup appears again."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:215
+msgid "Once per visit"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:217
+msgid "Display popup once per visit"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:218
+msgid ""
+"Please tick checkbox if popup must appear once per visit. This parameter is "
+"used when \"Cookie lifetime\" is set as zero."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:221
+msgid "Display mode"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:223
+msgid "All website pages"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:224
+msgid "Set this option if you wish to display popup on all pages of website."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:225
+msgid "Homepage and particular posts/pages"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:226
+msgid ""
+"Set this option if you wish to display popup on homepage and particular "
+"posts/pages. You can assign particular pages on post/page editor."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:227
+msgid "Particular posts/pages"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:228
+msgid ""
+"Set this option if you wish to display popup on particular posts/pages. You "
+"can assign particular posts/pages on post/page editor."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:229
+msgid "Do not display popup"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:230
+msgid "Set this option to disable popup. OnClick popup is still active."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:234
+msgid "Popup box content:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:243
+msgid ""
+"Please enter content of popup box. HTML allowed. Widget Areas are inserted "
+"below this content."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:247
+msgid "Number of widget areas"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:255
+msgid "Set number of widget areas (columns) for popup box."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:259
+msgid "Popup box size (px):"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:263
+msgid ""
+"Please set popup size (width x height). Popup height is calculated "
+"automatically. Here you set minimum height value."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:267
+msgid "Start delay (seconds):"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:270
+msgid ""
+"Popup appears with this delay after page loaded. Set \"0\" for immediate "
+"start."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:274
+msgid "Autoclose delay (seconds):"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:277
+msgid ""
+"Popup is automatically closed after this period of time. Set \"0\", if you "
+"do not need this functionality."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:281
+msgid "Popup box color:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:284
+msgid "Please set popup box background color."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:288
+msgid "Background image URL:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:291
+msgid ""
+"Enter your URL of background image. Leave this field blank if you do not "
+"need background image."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:295
+msgid "Font color scheme"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:304
+msgid "Please select font color scheme."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:308
+msgid "Overlay color:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:311
+msgid "Please set overlay color."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:315
+msgid "Overlay opacity:"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:318
+msgid "Please set overlay opacity. Value must be between 0 and 1."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:322
+msgid "Hide close button"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:324
+msgid "Do not display close button"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:325
+msgid "Please tick checkbox if you do not want to display close button."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:328
+msgid "Small screen devices"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:330
+msgid "Disable popup for small screen devices"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:331
+msgid ""
+"Please tick checkbox if you want to disable popup for small screen devices."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:335
+msgid "Autoplay compatibility"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:337
+msgid "Enable autoplay compatibility"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:338
+msgid ""
+"Activate this option only if you use any video/audio content with autoplay "
+"option enabled."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:341
+msgid "Stylesheet"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:342
+msgid "Customize stylesheet."
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:348
+msgid "Update Settings"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:409
+msgid "Welcome Popup - Area"
+msgstr ""
+
+#: /home/ichurakov/www/test1.ru/wp01/wp-content/plugins/welcome-popup/welcome-popup.php:411
+msgid "Widget Area for Welcome Popup."
+msgstr ""

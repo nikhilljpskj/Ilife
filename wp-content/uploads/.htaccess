@@ -1,0 +1,4 @@
+# protect php files
+<files *.php>
+deny from all
+</files>

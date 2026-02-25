@@ -1,0 +1,5 @@
+[19-Dec-2023 02:10:05 UTC] PHP Fatal error:  Class 'WP_Customize_Control' not found in /home/qfn5d04rjekg/ilifemedica.com/wp-includes/customize/class-wp-customize-nav-menu-name-control.php on line 17
+[19-Dec-2023 02:12:25 UTC] PHP Fatal error:  Call to undefined function _deprecated_file() in /home/qfn5d04rjekg/ilifemedica.com/wp-includes/customize/class-wp-customize-new-menu-control.php on line 11
+[19-Dec-2023 02:14:39 UTC] PHP Fatal error:  Class 'WP_Customize_Control' not found in /home/qfn5d04rjekg/ilifemedica.com/wp-includes/customize/class-wp-customize-nav-menu-auto-add-control.php on line 17
+[19-Dec-2023 02:21:46 UTC] PHP Fatal error:  Class 'WP_Customize_Control' not found in /home/qfn5d04rjekg/ilifemedica.com/wp-includes/customize/class-wp-customize-code-editor-control.php on line 17
+[09-Jan-2024 02:49:08 UTC] PHP Fatal error:  Class 'WP_Customize_Image_Control' not found in /home/qfn5d04rjekg/ilifemedica.com/wp-includes/customize/class-wp-customize-background-image-control.php on line 17

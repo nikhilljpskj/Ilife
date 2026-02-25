@@ -1,0 +1,8 @@
+[07-Nov-2023 05:53:16 UTC] PHP Notice:  Use of undefined constant WP_PLUGIN_DIR - assumed 'WP_PLUGIN_DIR' in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 05:53:16 UTC] PHP Fatal error:  Call to undefined function plugin_basename() in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 05:54:57 UTC] PHP Notice:  Use of undefined constant WP_PLUGIN_DIR - assumed 'WP_PLUGIN_DIR' in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 05:54:57 UTC] PHP Fatal error:  Call to undefined function plugin_basename() in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 05:59:00 UTC] PHP Notice:  Use of undefined constant WP_PLUGIN_DIR - assumed 'WP_PLUGIN_DIR' in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 05:59:00 UTC] PHP Fatal error:  Call to undefined function plugin_basename() in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 06:06:46 UTC] PHP Notice:  Use of undefined constant WP_PLUGIN_DIR - assumed 'WP_PLUGIN_DIR' in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41
+[07-Nov-2023 06:06:46 UTC] PHP Fatal error:  Call to undefined function plugin_basename() in /home/qfn5d04rjekg/ilifemedica.com/wp-content/plugins/social-pug/index.php on line 41

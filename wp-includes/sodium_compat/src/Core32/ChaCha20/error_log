@@ -1,0 +1,1 @@
+[19-Dec-2023 02:21:34 UTC] PHP Fatal error:  Class 'ParagonIE_Sodium_Core32_Util' not found in /home/qfn5d04rjekg/ilifemedica.com/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php on line 10
